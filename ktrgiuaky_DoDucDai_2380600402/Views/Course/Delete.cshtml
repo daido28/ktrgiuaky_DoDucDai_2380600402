@@ -1,0 +1,28 @@
+﻿@model ktrgiuaky_DoDucDai_2380600402.Models.Course
+
+@{
+    ViewData["Title"] = "Xóa học phần";
+}
+
+<div class="container mt-4">
+    <h2>Xác nhận xóa học phần</h2>
+    <div class="alert alert-danger">
+        <h5>Bạn có chắc chắn muốn xóa học phần này?</h5>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">@Model.Name</h5>
+            <p class="card-text">
+                <strong>Tín chỉ:</strong> @Model.Credits <br />
+                <strong>Giảng viên:</strong> @Model.Lecturer
+            </p>
+        </div>
+    </div>
+
+    <form asp-action="Delete" method="post" class="mt-3">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Xác nhận xóa</button>
+        <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+    </form>
+</div>

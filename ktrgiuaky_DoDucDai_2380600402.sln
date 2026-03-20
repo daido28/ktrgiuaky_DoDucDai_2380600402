@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ktrgiuaky_DoDucDai_2380600402", "ktrgiuaky_DoDucDai_2380600402\ktrgiuaky_DoDucDai_2380600402.csproj", "{24DE4EC3-1FBD-406C-A6A7-5B5184FEC16B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{24DE4EC3-1FBD-406C-A6A7-5B5184FEC16B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24DE4EC3-1FBD-406C-A6A7-5B5184FEC16B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24DE4EC3-1FBD-406C-A6A7-5B5184FEC16B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24DE4EC3-1FBD-406C-A6A7-5B5184FEC16B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F99806EB-5291-4A84-8C87-D698E74591D4}
+	EndGlobalSection
+EndGlobal
